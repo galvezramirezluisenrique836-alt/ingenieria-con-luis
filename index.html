@@ -328,19 +328,55 @@ h1 .w{display:inline-block;animation:rise .7s cubic-bezier(.2,.8,.2,1) both;anim
 @media (prefers-reduced-motion:reduce){
   .finding{animation:none}.btn{transition:none}
 }
+
+/* ---------- rediseño dic 2026 ---------- */
+.brand{display:inline-flex;align-items:center;gap:10px}
+.logo{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#FFB020);color:var(--accent-ink);font-size:1rem;letter-spacing:0}
+.intro{position:relative;padding:38px 0 26px;display:flex;flex-direction:column;gap:16px}
+.intro::before{content:"";position:absolute;right:-120px;top:-40px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,122,26,.28),transparent 65%);pointer-events:none;z-index:-1}
+.pill-top{align-self:flex-start;font-family:var(--f-mono);font-size:.76rem;color:#FFC27A;background:rgba(255,122,26,.12);border:1px solid rgba(255,122,26,.5);border-radius:999px;padding:5px 12px}
+.intro-title{font-family:var(--f-display);font-weight:700;text-transform:uppercase;line-height:1;font-size:clamp(2.7rem,11vw,5rem);max-width:13em;text-wrap:balance}
+.intro-title em{font-style:normal;color:var(--accent)}
+.intro-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:620px;margin-top:6px}
+.intro-stats div{display:flex;flex-direction:column;gap:2px;border-left:3px solid var(--accent);padding-left:10px}
+.intro-stats b{font-family:var(--f-display);font-size:clamp(1.9rem,8vw,2.8rem);line-height:.95}
+.intro-stats span{font-size:.76rem;color:var(--muted);line-height:1.3}
+.products a.card{position:relative;padding:16px 14px;border-radius:12px;gap:4px;box-shadow:0 14px 30px rgba(0,0,0,.28);transition:transform .15s ease,border-color .15s ease}
+.products a.card:hover{transform:translateY(-3px)}
+.products .tg{align-self:flex-start;font-style:normal;font-family:var(--f-mono);font-size:.66rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);background:rgba(255,122,26,.13);padding:2px 8px;border-radius:999px;margin-bottom:4px}
+.products a.card small{font-size:.84rem;color:var(--muted);line-height:1.3}
+.products a.card .pr{font-family:var(--f-display);font-weight:700;font-size:2rem;color:var(--text);margin-top:6px}
+.products a.new{border-radius:12px;box-shadow:0 14px 30px rgba(0,0,0,.28)}
+.products a.yt{border-radius:12px}
+@media (min-width:700px){.products{grid-template-columns:repeat(4,1fr)}.products a.new,.products a.yt{grid-column:auto;flex-direction:column;align-items:flex-start;justify-content:flex-start}.products a.yt{flex-direction:row;align-items:center}}
+section.co{background:linear-gradient(180deg,rgba(245,179,1,.10),rgba(245,179,1,0) 55%),#081528;border-top:3px solid #F5B301}
+.bar .btn.wa{background:#25D366;border-color:#25D366;color:#04301A}
+.bar .btn.wa:hover{background:#3EE07A}
+.bar .btn.wa::after{content:none}
+.cta-final{text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.cta-final .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn.ghost{background:transparent;color:var(--text);border-color:var(--line)}
+.btn.ghost:hover{background:var(--panel)}
 </style>
 </head>
 <body>
 
 <div class="wrap">
   <header class="top">
-    <span class="brand">Ingeniería con Luis</span>
-    <span class="ver">Costos y metrados</span>
+    <span class="brand"><span class="logo">IL</span>Ingeniería con Luis</span>
+    <span class="ver">Costos, presupuestos<br>y metrados</span>
   </header>
 
+  <div class="intro">
+    <p class="pill-top">Hecho por un ingeniero civil peruano, para ingenieros</p>
+    <p class="intro-title">Que el supervisor no encuentre <em>el error</em> antes que tú</p>
+    <p class="lead">Programas y servicios para revisar tus APU, metrar más rápido y armar tu presupuesto de obra en S10.</p>
+    <div class="intro-stats"><div><b>18</b><span>controles por auditoría</span></div><div><b>616</b><span>partidas en el catálogo de metrados</span></div><div><b>S10</b><span>Delphin, Presto y Excel</span></div></div>
+  </div>
+
   <nav class="products" aria-label="Productos">
-    <a href="#auditor"><b>Auditor APU Smart</b><span>S/ 149</span></a>
-    <a href="#metrados"><b>Metrados Smart</b><span>S/ 45</span></a>
+    <a class="card" href="#auditor"><i class="tg">Programa Windows</i><b>Auditor APU Smart</b><small>Revisa tus APU del S10 en segundos</small><span class="pr">S/ 149</span></a>
+    <a class="card" href="#metrados"><i class="tg">Macro Excel</i><b>Metrados Smart</b><small>Planilla con 8 especialidades</small><span class="pr">S/ 45</span></a>
     <a class="new" href="#cifraobra"><span style="display:flex;flex-direction:column;gap:2px"><b class="co-mark" style="color:var(--text)">CIFRA<i>OBRA</i></b><span>Te armo tu presupuesto de obra</span></span><em>NUEVO</em></a>
     <a class="yt" href="https://www.youtube.com/@LuisEnriqueGalvezRamirez" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9l5 3-5 3z" fill="#0A1A30"/></svg><span class="ytt"><b>Mi canal de YouTube</b><span>Tutoriales de costos, metrados y APU</span></span></a>
   </nav>
@@ -629,6 +665,17 @@ h1 .w{display:inline-block;animation:rise .7s cubic-bezier(.2,.8,.2,1) both;anim
   </div>
 </section>
 
+<section id="contacto">
+  <div class="wrap cta-final">
+    <h2>¿Tienes dudas? Escríbeme</h2>
+    <p class="muted">Te respondo yo, Luis, ingeniero civil colegiado.</p>
+    <div class="row">
+      <a class="btn" href="https://wa.me/51924027017?text=Hola%20Luis%2C%20vengo%20de%20tu%20p%C3%A1gina.%20Tengo%20una%20consulta." target="_blank" rel="noopener">WhatsApp 924 027 017</a>
+      <a class="btn ghost" href="https://www.youtube.com/@LuisEnriqueGalvezRamirez" target="_blank" rel="noopener">Mi canal de YouTube</a>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">Ingeniería con Luis · <a href="https://www.youtube.com/@LuisEnriqueGalvezRamirez" target="_blank" rel="noopener">Canal de YouTube</a></div>
 </footer>
@@ -636,7 +683,7 @@ h1 .w{display:inline-block;animation:rise .7s cubic-bezier(.2,.8,.2,1) both;anim
 <div class="bar">
   <div class="bar-in">
     <div class="what"><b>Ingeniería con Luis</b><span>Programas y presupuestos</span></div>
-    <a class="btn" href="https://wa.me/51924027017?text=Hola%20Luis%2C%20vengo%20de%20TikTok.%20Quiero%20informaci%C3%B3n%20de%20tus%20programas." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.500a8.500 8.500 0 0 1-12.600 7.400L3 20.500l1.700-5A8.500 8.500 0 1 1 21 11.500z"/></svg> WhatsApp</a>
+    <a class="btn wa" href="https://wa.me/51924027017?text=Hola%20Luis%2C%20vengo%20de%20TikTok.%20Quiero%20informaci%C3%B3n%20de%20tus%20programas." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.500a8.500 8.500 0 0 1-12.600 7.400L3 20.500l1.700-5A8.500 8.500 0 1 1 21 11.500z"/></svg> WhatsApp</a>
   </div>
 </div>
 
